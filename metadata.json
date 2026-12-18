@@ -1,0 +1,6 @@
+{
+  "name": "GlobalTrading AI",
+  "description": "AI-powered multi-broker trading assistant, automated risk-managed execution terminal, and configurable SaaS subscription platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

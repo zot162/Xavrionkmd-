@@ -1,0 +1,15 @@
+services:
+  globaltrading:
+    build: .
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - globaltrading_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  globaltrading_data:

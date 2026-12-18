@@ -1,0 +1,18 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Private database files
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# Environment secrets
+.env
+.env.local
+.env.production
